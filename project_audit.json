@@ -1,0 +1,646 @@
+{
+  "root": "/Users/vincentdesmouceaux/b4",
+  "files_scanned": 125,
+  "duration_sec": 0.5837008953094482,
+  "counts": {
+    "ERROR": 12,
+    "WARN": 29,
+    "INFO": 47
+  },
+  "issues": [
+    {
+      "severity": "ERROR",
+      "path": "leak_scan_results_1760133274.csv",
+      "code": "secret_match",
+      "message": "Pattern secret détecté: hex32_maybe_secret",
+      "meta": {
+        "pattern": "hex32_maybe_secret"
+      }
+    },
+    {
+      "severity": "ERROR",
+      "path": "leak_scan_results_1760133274.json",
+      "code": "json_invalid",
+      "message": "JSON invalide: Unterminated string starting at: line 37396 column 14 (char 2090089)",
+      "meta": {}
+    },
+    {
+      "severity": "ERROR",
+      "path": "leak_scan_results_1760133274.json",
+      "code": "secret_match",
+      "message": "Pattern secret détecté: hex32_maybe_secret",
+      "meta": {
+        "pattern": "hex32_maybe_secret"
+      }
+    },
+    {
+      "severity": "ERROR",
+      "path": "leak_scan_results_1760133323.csv",
+      "code": "secret_match",
+      "message": "Pattern secret détecté: hex32_maybe_secret",
+      "meta": {
+        "pattern": "hex32_maybe_secret"
+      }
+    },
+    {
+      "severity": "ERROR",
+      "path": "leak_scan_results_1760133323.json",
+      "code": "json_invalid",
+      "message": "JSON invalide: Unterminated string starting at: line 37470 column 16 (char 2090564)",
+      "meta": {}
+    },
+    {
+      "severity": "ERROR",
+      "path": "leak_scan_results_1760133323.json",
+      "code": "secret_match",
+      "message": "Pattern secret détecté: hex32_maybe_secret",
+      "meta": {
+        "pattern": "hex32_maybe_secret"
+      }
+    },
+    {
+      "severity": "ERROR",
+      "path": "leak_scan_results_1760133385.csv",
+      "code": "secret_match",
+      "message": "Pattern secret détecté: hex32_maybe_secret",
+      "meta": {
+        "pattern": "hex32_maybe_secret"
+      }
+    },
+    {
+      "severity": "ERROR",
+      "path": "leak_scan_results_1760133385.json",
+      "code": "json_invalid",
+      "message": "JSON invalide: Unterminated string starting at: line 37550 column 16 (char 2090346)",
+      "meta": {}
+    },
+    {
+      "severity": "ERROR",
+      "path": "leak_scan_results_1760133385.json",
+      "code": "secret_match",
+      "message": "Pattern secret détecté: hex32_maybe_secret",
+      "meta": {
+        "pattern": "hex32_maybe_secret"
+      }
+    },
+    {
+      "severity": "ERROR",
+      "path": "leak_scan_results_1760135503.csv",
+      "code": "secret_match",
+      "message": "Pattern secret détecté: hex32_maybe_secret",
+      "meta": {
+        "pattern": "hex32_maybe_secret"
+      }
+    },
+    {
+      "severity": "ERROR",
+      "path": "leak_scan_results_1760135503.json",
+      "code": "json_invalid",
+      "message": "JSON invalide: Unterminated string starting at: line 41453 column 14 (char 2088168)",
+      "meta": {}
+    },
+    {
+      "severity": "ERROR",
+      "path": "leak_scan_results_1760135503.json",
+      "code": "secret_match",
+      "message": "Pattern secret détecté: hex32_maybe_secret",
+      "meta": {
+        "pattern": "hex32_maybe_secret"
+      }
+    },
+    {
+      "severity": "WARN",
+      "path": "debug_run_1760301598.csv",
+      "code": "crlf_detected",
+      "message": "Fin de ligne Windows (CRLF) détectée",
+      "meta": {}
+    },
+    {
+      "severity": "WARN",
+      "path": "debug_run_1760301739.csv",
+      "code": "crlf_detected",
+      "message": "Fin de ligne Windows (CRLF) détectée",
+      "meta": {}
+    },
+    {
+      "severity": "WARN",
+      "path": "leak_scan_results_1760133274.csv",
+      "code": "crlf_detected",
+      "message": "Fin de ligne Windows (CRLF) détectée",
+      "meta": {}
+    },
+    {
+      "severity": "WARN",
+      "path": "leak_scan_results_1760133323.csv",
+      "code": "crlf_detected",
+      "message": "Fin de ligne Windows (CRLF) détectée",
+      "meta": {}
+    },
+    {
+      "severity": "WARN",
+      "path": "leak_scan_results_1760133385.csv",
+      "code": "crlf_detected",
+      "message": "Fin de ligne Windows (CRLF) détectée",
+      "meta": {}
+    },
+    {
+      "severity": "WARN",
+      "path": "leak_scan_results_1760135503.csv",
+      "code": "crlf_detected",
+      "message": "Fin de ligne Windows (CRLF) détectée",
+      "meta": {}
+    },
+    {
+      "severity": "WARN",
+      "path": "leak_scan_results_1760136942.csv",
+      "code": "crlf_detected",
+      "message": "Fin de ligne Windows (CRLF) détectée",
+      "meta": {}
+    },
+    {
+      "severity": "WARN",
+      "path": "leak_scan_results_1760137487.csv",
+      "code": "crlf_detected",
+      "message": "Fin de ligne Windows (CRLF) détectée",
+      "meta": {}
+    },
+    {
+      "severity": "WARN",
+      "path": "leak_scan_results_1761945777.csv",
+      "code": "crlf_detected",
+      "message": "Fin de ligne Windows (CRLF) détectée",
+      "meta": {}
+    },
+    {
+      "severity": "WARN",
+      "path": "leak_scan_results_1761945806.csv",
+      "code": "crlf_detected",
+      "message": "Fin de ligne Windows (CRLF) détectée",
+      "meta": {}
+    },
+    {
+      "severity": "WARN",
+      "path": "leak_scan_results_1761945859.csv",
+      "code": "crlf_detected",
+      "message": "Fin de ligne Windows (CRLF) détectée",
+      "meta": {}
+    },
+    {
+      "severity": "WARN",
+      "path": "leak_scan_results_1761947593.csv",
+      "code": "crlf_detected",
+      "message": "Fin de ligne Windows (CRLF) détectée",
+      "meta": {}
+    },
+    {
+      "severity": "WARN",
+      "path": "leak_scan_results_1761948554.csv",
+      "code": "crlf_detected",
+      "message": "Fin de ligne Windows (CRLF) détectée",
+      "meta": {}
+    },
+    {
+      "severity": "WARN",
+      "path": "leak_scan_results_1761949548.csv",
+      "code": "crlf_detected",
+      "message": "Fin de ligne Windows (CRLF) détectée",
+      "meta": {}
+    },
+    {
+      "severity": "WARN",
+      "path": "leak_scan_results_1761953783.csv",
+      "code": "crlf_detected",
+      "message": "Fin de ligne Windows (CRLF) détectée",
+      "meta": {}
+    },
+    {
+      "severity": "WARN",
+      "path": "leak_scan_results_1761954434.csv",
+      "code": "crlf_detected",
+      "message": "Fin de ligne Windows (CRLF) détectée",
+      "meta": {}
+    },
+    {
+      "severity": "WARN",
+      "path": "leak_scan_results_1761954434_raw.csv",
+      "code": "crlf_detected",
+      "message": "Fin de ligne Windows (CRLF) détectée",
+      "meta": {}
+    },
+    {
+      "severity": "WARN",
+      "path": "leak_scan_results_1761955693.csv",
+      "code": "crlf_detected",
+      "message": "Fin de ligne Windows (CRLF) détectée",
+      "meta": {}
+    },
+    {
+      "severity": "WARN",
+      "path": "leak_scan_results_1761955693_raw.csv",
+      "code": "crlf_detected",
+      "message": "Fin de ligne Windows (CRLF) détectée",
+      "meta": {}
+    },
+    {
+      "severity": "WARN",
+      "path": "leak_scan_results_1761956762.csv",
+      "code": "crlf_detected",
+      "message": "Fin de ligne Windows (CRLF) détectée",
+      "meta": {}
+    },
+    {
+      "severity": "WARN",
+      "path": "leak_scan_results_1761956762_raw.csv",
+      "code": "crlf_detected",
+      "message": "Fin de ligne Windows (CRLF) détectée",
+      "meta": {}
+    },
+    {
+      "severity": "WARN",
+      "path": "leak_scan_results_1761960086.csv",
+      "code": "crlf_detected",
+      "message": "Fin de ligne Windows (CRLF) détectée",
+      "meta": {}
+    },
+    {
+      "severity": "WARN",
+      "path": "leak_scan_results_1761960086_raw.csv",
+      "code": "crlf_detected",
+      "message": "Fin de ligne Windows (CRLF) détectée",
+      "meta": {}
+    },
+    {
+      "severity": "WARN",
+      "path": "leak_scan_results_1761961965.csv",
+      "code": "crlf_detected",
+      "message": "Fin de ligne Windows (CRLF) détectée",
+      "meta": {}
+    },
+    {
+      "severity": "WARN",
+      "path": "project_audit.py",
+      "code": "key_perms_open",
+      "message": "Permissions trop larges (0o644), privilégier 0o600",
+      "meta": {}
+    },
+    {
+      "severity": "WARN",
+      "path": "resultats_1761944403.csv",
+      "code": "crlf_detected",
+      "message": "Fin de ligne Windows (CRLF) détectée",
+      "meta": {}
+    },
+    {
+      "severity": "WARN",
+      "path": "resultats_1761944654.csv",
+      "code": "crlf_detected",
+      "message": "Fin de ligne Windows (CRLF) détectée",
+      "meta": {}
+    },
+    {
+      "severity": "WARN",
+      "path": "resultats_1761945012.csv",
+      "code": "crlf_detected",
+      "message": "Fin de ligne Windows (CRLF) détectée",
+      "meta": {}
+    },
+    {
+      "severity": "WARN",
+      "path": "resultats_1761945129.csv",
+      "code": "crlf_detected",
+      "message": "Fin de ligne Windows (CRLF) détectée",
+      "meta": {}
+    },
+    {
+      "severity": "INFO",
+      "path": "\"",
+      "code": "no_trailing_newline",
+      "message": "Fin de fichier sans newline",
+      "meta": {}
+    },
+    {
+      "severity": "INFO",
+      "path": "&",
+      "code": "no_trailing_newline",
+      "message": "Fin de fichier sans newline",
+      "meta": {}
+    },
+    {
+      "severity": "INFO",
+      "path": ".gitignore",
+      "code": "repo_expected_missing",
+      "message": "Fichier recommandé manquant: .gitignore",
+      "meta": {}
+    },
+    {
+      "severity": "INFO",
+      "path": ".selftest_html/ahmia_selftest_1761958474756.html",
+      "code": "trailing_spaces",
+      "message": "Lignes avec espaces traînants: 12",
+      "meta": {}
+    },
+    {
+      "severity": "INFO",
+      "path": ".selftest_html/ahmia_selftest_1761958475224.html",
+      "code": "trailing_spaces",
+      "message": "Lignes avec espaces traînants: 12",
+      "meta": {}
+    },
+    {
+      "severity": "INFO",
+      "path": ".selftest_html/ahmia_selftest_1761958551395.html",
+      "code": "trailing_spaces",
+      "message": "Lignes avec espaces traînants: 12",
+      "meta": {}
+    },
+    {
+      "severity": "INFO",
+      "path": ".selftest_html/ahmia_selftest_1761958551910.html",
+      "code": "trailing_spaces",
+      "message": "Lignes avec espaces traînants: 12",
+      "meta": {}
+    },
+    {
+      "severity": "INFO",
+      "path": "LICENSE",
+      "code": "repo_expected_missing",
+      "message": "Fichier recommandé manquant: LICENSE",
+      "meta": {}
+    },
+    {
+      "severity": "INFO",
+      "path": "LOG",
+      "code": "no_trailing_newline",
+      "message": "Fin de fichier sans newline",
+      "meta": {}
+    },
+    {
+      "severity": "INFO",
+      "path": "NetworkRibbonsMetal.mm",
+      "code": "trailing_spaces",
+      "message": "Lignes avec espaces traînants: 2",
+      "meta": {}
+    },
+    {
+      "severity": "INFO",
+      "path": "README.md",
+      "code": "repo_expected_missing",
+      "message": "Fichier recommandé manquant: README.md",
+      "meta": {}
+    },
+    {
+      "severity": "INFO",
+      "path": "debug_run_1760301598.json",
+      "code": "no_trailing_newline",
+      "message": "Fin de fichier sans newline",
+      "meta": {}
+    },
+    {
+      "severity": "INFO",
+      "path": "debug_run_1760301739.json",
+      "code": "no_trailing_newline",
+      "message": "Fin de fichier sans newline",
+      "meta": {}
+    },
+    {
+      "severity": "INFO",
+      "path": "form",
+      "code": "no_trailing_newline",
+      "message": "Fin de fichier sans newline",
+      "meta": {}
+    },
+    {
+      "severity": "INFO",
+      "path": "leak_scan_results_1760132039.json",
+      "code": "no_trailing_newline",
+      "message": "Fin de fichier sans newline",
+      "meta": {}
+    },
+    {
+      "severity": "INFO",
+      "path": "leak_scan_results_1760133274.csv",
+      "code": "no_trailing_newline",
+      "message": "Fin de fichier sans newline",
+      "meta": {}
+    },
+    {
+      "severity": "INFO",
+      "path": "leak_scan_results_1760133274.json",
+      "code": "no_trailing_newline",
+      "message": "Fin de fichier sans newline",
+      "meta": {}
+    },
+    {
+      "severity": "INFO",
+      "path": "leak_scan_results_1760133323.csv",
+      "code": "no_trailing_newline",
+      "message": "Fin de fichier sans newline",
+      "meta": {}
+    },
+    {
+      "severity": "INFO",
+      "path": "leak_scan_results_1760133323.json",
+      "code": "no_trailing_newline",
+      "message": "Fin de fichier sans newline",
+      "meta": {}
+    },
+    {
+      "severity": "INFO",
+      "path": "leak_scan_results_1760133385.csv",
+      "code": "no_trailing_newline",
+      "message": "Fin de fichier sans newline",
+      "meta": {}
+    },
+    {
+      "severity": "INFO",
+      "path": "leak_scan_results_1760133385.json",
+      "code": "no_trailing_newline",
+      "message": "Fin de fichier sans newline",
+      "meta": {}
+    },
+    {
+      "severity": "INFO",
+      "path": "leak_scan_results_1760135503.json",
+      "code": "no_trailing_newline",
+      "message": "Fin de fichier sans newline",
+      "meta": {}
+    },
+    {
+      "severity": "INFO",
+      "path": "leak_scan_results_1760136942.json",
+      "code": "no_trailing_newline",
+      "message": "Fin de fichier sans newline",
+      "meta": {}
+    },
+    {
+      "severity": "INFO",
+      "path": "leak_scan_results_1760137487.json",
+      "code": "no_trailing_newline",
+      "message": "Fin de fichier sans newline",
+      "meta": {}
+    },
+    {
+      "severity": "INFO",
+      "path": "leak_scan_results_1761945777.json",
+      "code": "no_trailing_newline",
+      "message": "Fin de fichier sans newline",
+      "meta": {}
+    },
+    {
+      "severity": "INFO",
+      "path": "leak_scan_results_1761945806.json",
+      "code": "no_trailing_newline",
+      "message": "Fin de fichier sans newline",
+      "meta": {}
+    },
+    {
+      "severity": "INFO",
+      "path": "leak_scan_results_1761945859.json",
+      "code": "no_trailing_newline",
+      "message": "Fin de fichier sans newline",
+      "meta": {}
+    },
+    {
+      "severity": "INFO",
+      "path": "leak_scan_results_1761947593.json",
+      "code": "no_trailing_newline",
+      "message": "Fin de fichier sans newline",
+      "meta": {}
+    },
+    {
+      "severity": "INFO",
+      "path": "leak_scan_results_1761948554.json",
+      "code": "no_trailing_newline",
+      "message": "Fin de fichier sans newline",
+      "meta": {}
+    },
+    {
+      "severity": "INFO",
+      "path": "leak_scan_results_1761949548.json",
+      "code": "no_trailing_newline",
+      "message": "Fin de fichier sans newline",
+      "meta": {}
+    },
+    {
+      "severity": "INFO",
+      "path": "leak_scan_results_1761953783.json",
+      "code": "no_trailing_newline",
+      "message": "Fin de fichier sans newline",
+      "meta": {}
+    },
+    {
+      "severity": "INFO",
+      "path": "leak_scan_results_1761954434.json",
+      "code": "no_trailing_newline",
+      "message": "Fin de fichier sans newline",
+      "meta": {}
+    },
+    {
+      "severity": "INFO",
+      "path": "leak_scan_results_1761955693.json",
+      "code": "no_trailing_newline",
+      "message": "Fin de fichier sans newline",
+      "meta": {}
+    },
+    {
+      "severity": "INFO",
+      "path": "leak_scan_results_1761956762.json",
+      "code": "no_trailing_newline",
+      "message": "Fin de fichier sans newline",
+      "meta": {}
+    },
+    {
+      "severity": "INFO",
+      "path": "leak_scan_results_1761960086.json",
+      "code": "no_trailing_newline",
+      "message": "Fin de fichier sans newline",
+      "meta": {}
+    },
+    {
+      "severity": "INFO",
+      "path": "leak_scan_results_1761961434.json",
+      "code": "no_trailing_newline",
+      "message": "Fin de fichier sans newline",
+      "meta": {}
+    },
+    {
+      "severity": "INFO",
+      "path": "leak_scan_results_1761961574.json",
+      "code": "no_trailing_newline",
+      "message": "Fin de fichier sans newline",
+      "meta": {}
+    },
+    {
+      "severity": "INFO",
+      "path": "leak_scan_results_1761961965.json",
+      "code": "no_trailing_newline",
+      "message": "Fin de fichier sans newline",
+      "meta": {}
+    },
+    {
+      "severity": "INFO",
+      "path": "metal_ribbons.py",
+      "code": "trailing_spaces",
+      "message": "Lignes avec espaces traînants: 26",
+      "meta": {}
+    },
+    {
+      "severity": "INFO",
+      "path": "module_cache/modules.timestamp",
+      "code": "no_trailing_newline",
+      "message": "Fin de fichier sans newline",
+      "meta": {}
+    },
+    {
+      "severity": "INFO",
+      "path": "of",
+      "code": "no_trailing_newline",
+      "message": "Fin de fichier sans newline",
+      "meta": {}
+    },
+    {
+      "severity": "INFO",
+      "path": "project_audit.py",
+      "code": "todo_fixme",
+      "message": "TODO=3, FIXME=3",
+      "meta": {}
+    },
+    {
+      "severity": "INFO",
+      "path": "quoted",
+      "code": "no_trailing_newline",
+      "message": "Fin de fichier sans newline",
+      "meta": {}
+    },
+    {
+      "severity": "INFO",
+      "path": "resultats_1761944403.json",
+      "code": "no_trailing_newline",
+      "message": "Fin de fichier sans newline",
+      "meta": {}
+    },
+    {
+      "severity": "INFO",
+      "path": "resultats_1761944654.json",
+      "code": "no_trailing_newline",
+      "message": "Fin de fichier sans newline",
+      "meta": {}
+    },
+    {
+      "severity": "INFO",
+      "path": "resultats_1761945012.json",
+      "code": "no_trailing_newline",
+      "message": "Fin de fichier sans newline",
+      "meta": {}
+    },
+    {
+      "severity": "INFO",
+      "path": "resultats_1761945129.json",
+      "code": "no_trailing_newline",
+      "message": "Fin de fichier sans newline",
+      "meta": {}
+    }
+  ],
+  "rules_version": "1",
+  "timestamp": 1765587558
+}

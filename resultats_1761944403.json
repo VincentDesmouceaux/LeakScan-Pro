@@ -1,0 +1,37 @@
+{
+  "input": {
+    "name": "Quentin Guibert",
+    "aliases": [
+      "Alias1",
+      "Alias2"
+    ],
+    "emails": [
+      "Quentin.guibert@orange.com"
+    ],
+    "phone_raw": "",
+    "phone_e164": "",
+    "generated_queries_count": 20,
+    "strict": true,
+    "min_score": 4,
+    "max_hits": 200,
+    "match_url": true
+  },
+  "breaches": {
+    "by_phone": null,
+    "by_email": {
+      "Quentin.guibert@orange.com": {
+        "ok": false,
+        "reason": "HIBP_API_KEY manquant",
+        "breaches": []
+      }
+    }
+  },
+  "index_results": [],
+  "dehashed": {
+    "ok": false,
+    "reason": "DeHashed credentials manquants",
+    "total": 0,
+    "entries": []
+  },
+  "timestamp": 1761944403
+}

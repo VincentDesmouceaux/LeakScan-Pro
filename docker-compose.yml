@@ -1,0 +1,42 @@
+services:
+  leakscan-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: leakscan-api:latest
+    container_name: leakscan-api
+    # Use image default CMD (starts embedded Tor + API)
+    ports:
+      - "${HOST_PORT:-6500}:${PORT:-6500}"
+    environment:
+      - PORT=${PORT:-6500}
+      - LEAKSCAN_DEBUG=1
+      - LEAKSCAN_INDEXERS=${LEAKSCAN_INDEXERS:-ahmia,metager,onionsearchengine,onionland,searxng}
+      - SEARX_URL=${SEARX_URL:-}
+      # Enable Onion resolver (embedded Tor)
+      - ENABLE_ONION_RESOLVER=1
+      - TOR_SOCKS_HOST=127.0.0.1
+      - TOR_SOCKS_PORT=9050
+      - ONION_RESOLVE_TIMEOUT=25
+      - ONION_RESOLVE_MAX=10
+      - ONION_RESOLVE_SLEEP=1.0
+      # Optional reliability/capacity boosters
+      - GOOGLE_API_KEY=${GOOGLE_API_KEY:-}
+      - GOOGLE_CSE_ID=${GOOGLE_CSE_ID:-}
+      - BING_API_KEY=${BING_API_KEY:-}
+      - SEARX_URL=${SEARX_URL:-}
+      - LEAKSCAN_UA=${LEAKSCAN_UA:-}
+      - LEAKSCAN_SLEEP=1.2
+      # Email/breach lookups
+      - IPQS_API_KEY=${IPQS_API_KEY:-}
+      - EMAILREP_TOKEN=${EMAILREP_TOKEN:-}
+      - LEAKCHECK_API_KEY=${LEAKCHECK_API_KEY:-}
+      - RAPIDAPI_KEY=${RAPIDAPI_KEY:-}
+      - BREACHDIRECTORY_HOST=${BREACHDIRECTORY_HOST:-breachdirectory.p.rapidapi.com}
+      - LEAKLOOKUP_API_KEY=${LEAKLOOKUP_API_KEY:-}
+      - API_TOKEN=${API_TOKEN:-}
+      - HIBP_API_KEY=${HIBP_API_KEY:-}
+      - DEHASHED_EMAIL=${DEHASHED_EMAIL:-}
+      - DEHASHED_API_KEY=${DEHASHED_API_KEY:-}
+    restart: unless-stopped
+    # No external tor service needed

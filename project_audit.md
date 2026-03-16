@@ -1,0 +1,103 @@
+# Project Audit — Résumé
+
+- Racine : `/Users/vincentdesmouceaux/b4`
+- Fichiers scannés : **125**
+- Durée : 0.58s
+- Règles : v1
+
+## Statut global
+- **ERROR** : 12  
+- **WARN** : 29  
+- **INFO** : 47
+
+## Erreurs (12)
+- `leak_scan_results_1760133274.csv` — **secret_match** — Pattern secret détecté: hex32_maybe_secret — {"pattern": "hex32_maybe_secret"}
+- `leak_scan_results_1760133274.json` — **json_invalid** — JSON invalide: Unterminated string starting at: line 37396 column 14 (char 2090089)
+- `leak_scan_results_1760133274.json` — **secret_match** — Pattern secret détecté: hex32_maybe_secret — {"pattern": "hex32_maybe_secret"}
+- `leak_scan_results_1760133323.csv` — **secret_match** — Pattern secret détecté: hex32_maybe_secret — {"pattern": "hex32_maybe_secret"}
+- `leak_scan_results_1760133323.json` — **json_invalid** — JSON invalide: Unterminated string starting at: line 37470 column 16 (char 2090564)
+- `leak_scan_results_1760133323.json` — **secret_match** — Pattern secret détecté: hex32_maybe_secret — {"pattern": "hex32_maybe_secret"}
+- `leak_scan_results_1760133385.csv` — **secret_match** — Pattern secret détecté: hex32_maybe_secret — {"pattern": "hex32_maybe_secret"}
+- `leak_scan_results_1760133385.json` — **json_invalid** — JSON invalide: Unterminated string starting at: line 37550 column 16 (char 2090346)
+- `leak_scan_results_1760133385.json` — **secret_match** — Pattern secret détecté: hex32_maybe_secret — {"pattern": "hex32_maybe_secret"}
+- `leak_scan_results_1760135503.csv` — **secret_match** — Pattern secret détecté: hex32_maybe_secret — {"pattern": "hex32_maybe_secret"}
+- `leak_scan_results_1760135503.json` — **json_invalid** — JSON invalide: Unterminated string starting at: line 41453 column 14 (char 2088168)
+- `leak_scan_results_1760135503.json` — **secret_match** — Pattern secret détecté: hex32_maybe_secret — {"pattern": "hex32_maybe_secret"}
+## Avertissements (29)
+- `debug_run_1760301598.csv` — **crlf_detected** — Fin de ligne Windows (CRLF) détectée
+- `debug_run_1760301739.csv` — **crlf_detected** — Fin de ligne Windows (CRLF) détectée
+- `leak_scan_results_1760133274.csv` — **crlf_detected** — Fin de ligne Windows (CRLF) détectée
+- `leak_scan_results_1760133323.csv` — **crlf_detected** — Fin de ligne Windows (CRLF) détectée
+- `leak_scan_results_1760133385.csv` — **crlf_detected** — Fin de ligne Windows (CRLF) détectée
+- `leak_scan_results_1760135503.csv` — **crlf_detected** — Fin de ligne Windows (CRLF) détectée
+- `leak_scan_results_1760136942.csv` — **crlf_detected** — Fin de ligne Windows (CRLF) détectée
+- `leak_scan_results_1760137487.csv` — **crlf_detected** — Fin de ligne Windows (CRLF) détectée
+- `leak_scan_results_1761945777.csv` — **crlf_detected** — Fin de ligne Windows (CRLF) détectée
+- `leak_scan_results_1761945806.csv` — **crlf_detected** — Fin de ligne Windows (CRLF) détectée
+- `leak_scan_results_1761945859.csv` — **crlf_detected** — Fin de ligne Windows (CRLF) détectée
+- `leak_scan_results_1761947593.csv` — **crlf_detected** — Fin de ligne Windows (CRLF) détectée
+- `leak_scan_results_1761948554.csv` — **crlf_detected** — Fin de ligne Windows (CRLF) détectée
+- `leak_scan_results_1761949548.csv` — **crlf_detected** — Fin de ligne Windows (CRLF) détectée
+- `leak_scan_results_1761953783.csv` — **crlf_detected** — Fin de ligne Windows (CRLF) détectée
+- `leak_scan_results_1761954434.csv` — **crlf_detected** — Fin de ligne Windows (CRLF) détectée
+- `leak_scan_results_1761954434_raw.csv` — **crlf_detected** — Fin de ligne Windows (CRLF) détectée
+- `leak_scan_results_1761955693.csv` — **crlf_detected** — Fin de ligne Windows (CRLF) détectée
+- `leak_scan_results_1761955693_raw.csv` — **crlf_detected** — Fin de ligne Windows (CRLF) détectée
+- `leak_scan_results_1761956762.csv` — **crlf_detected** — Fin de ligne Windows (CRLF) détectée
+- `leak_scan_results_1761956762_raw.csv` — **crlf_detected** — Fin de ligne Windows (CRLF) détectée
+- `leak_scan_results_1761960086.csv` — **crlf_detected** — Fin de ligne Windows (CRLF) détectée
+- `leak_scan_results_1761960086_raw.csv` — **crlf_detected** — Fin de ligne Windows (CRLF) détectée
+- `leak_scan_results_1761961965.csv` — **crlf_detected** — Fin de ligne Windows (CRLF) détectée
+- `project_audit.py` — **key_perms_open** — Permissions trop larges (0o644), privilégier 0o600
+- `resultats_1761944403.csv` — **crlf_detected** — Fin de ligne Windows (CRLF) détectée
+- `resultats_1761944654.csv` — **crlf_detected** — Fin de ligne Windows (CRLF) détectée
+- `resultats_1761945012.csv` — **crlf_detected** — Fin de ligne Windows (CRLF) détectée
+- `resultats_1761945129.csv` — **crlf_detected** — Fin de ligne Windows (CRLF) détectée
+## Infos (47)
+- `"` — **no_trailing_newline** — Fin de fichier sans newline
+- `&` — **no_trailing_newline** — Fin de fichier sans newline
+- `.gitignore` — **repo_expected_missing** — Fichier recommandé manquant: .gitignore
+- `.selftest_html/ahmia_selftest_1761958474756.html` — **trailing_spaces** — Lignes avec espaces traînants: 12
+- `.selftest_html/ahmia_selftest_1761958475224.html` — **trailing_spaces** — Lignes avec espaces traînants: 12
+- `.selftest_html/ahmia_selftest_1761958551395.html` — **trailing_spaces** — Lignes avec espaces traînants: 12
+- `.selftest_html/ahmia_selftest_1761958551910.html` — **trailing_spaces** — Lignes avec espaces traînants: 12
+- `LICENSE` — **repo_expected_missing** — Fichier recommandé manquant: LICENSE
+- `LOG` — **no_trailing_newline** — Fin de fichier sans newline
+- `NetworkRibbonsMetal.mm` — **trailing_spaces** — Lignes avec espaces traînants: 2
+- `README.md` — **repo_expected_missing** — Fichier recommandé manquant: README.md
+- `debug_run_1760301598.json` — **no_trailing_newline** — Fin de fichier sans newline
+- `debug_run_1760301739.json` — **no_trailing_newline** — Fin de fichier sans newline
+- `form` — **no_trailing_newline** — Fin de fichier sans newline
+- `leak_scan_results_1760132039.json` — **no_trailing_newline** — Fin de fichier sans newline
+- `leak_scan_results_1760133274.csv` — **no_trailing_newline** — Fin de fichier sans newline
+- `leak_scan_results_1760133274.json` — **no_trailing_newline** — Fin de fichier sans newline
+- `leak_scan_results_1760133323.csv` — **no_trailing_newline** — Fin de fichier sans newline
+- `leak_scan_results_1760133323.json` — **no_trailing_newline** — Fin de fichier sans newline
+- `leak_scan_results_1760133385.csv` — **no_trailing_newline** — Fin de fichier sans newline
+- `leak_scan_results_1760133385.json` — **no_trailing_newline** — Fin de fichier sans newline
+- `leak_scan_results_1760135503.json` — **no_trailing_newline** — Fin de fichier sans newline
+- `leak_scan_results_1760136942.json` — **no_trailing_newline** — Fin de fichier sans newline
+- `leak_scan_results_1760137487.json` — **no_trailing_newline** — Fin de fichier sans newline
+- `leak_scan_results_1761945777.json` — **no_trailing_newline** — Fin de fichier sans newline
+- `leak_scan_results_1761945806.json` — **no_trailing_newline** — Fin de fichier sans newline
+- `leak_scan_results_1761945859.json` — **no_trailing_newline** — Fin de fichier sans newline
+- `leak_scan_results_1761947593.json` — **no_trailing_newline** — Fin de fichier sans newline
+- `leak_scan_results_1761948554.json` — **no_trailing_newline** — Fin de fichier sans newline
+- `leak_scan_results_1761949548.json` — **no_trailing_newline** — Fin de fichier sans newline
+- `leak_scan_results_1761953783.json` — **no_trailing_newline** — Fin de fichier sans newline
+- `leak_scan_results_1761954434.json` — **no_trailing_newline** — Fin de fichier sans newline
+- `leak_scan_results_1761955693.json` — **no_trailing_newline** — Fin de fichier sans newline
+- `leak_scan_results_1761956762.json` — **no_trailing_newline** — Fin de fichier sans newline
+- `leak_scan_results_1761960086.json` — **no_trailing_newline** — Fin de fichier sans newline
+- `leak_scan_results_1761961434.json` — **no_trailing_newline** — Fin de fichier sans newline
+- `leak_scan_results_1761961574.json` — **no_trailing_newline** — Fin de fichier sans newline
+- `leak_scan_results_1761961965.json` — **no_trailing_newline** — Fin de fichier sans newline
+- `metal_ribbons.py` — **trailing_spaces** — Lignes avec espaces traînants: 26
+- `module_cache/modules.timestamp` — **no_trailing_newline** — Fin de fichier sans newline
+- `of` — **no_trailing_newline** — Fin de fichier sans newline
+- `project_audit.py` — **todo_fixme** — TODO=3, FIXME=3
+- `quoted` — **no_trailing_newline** — Fin de fichier sans newline
+- `resultats_1761944403.json` — **no_trailing_newline** — Fin de fichier sans newline
+- `resultats_1761944654.json` — **no_trailing_newline** — Fin de fichier sans newline
+- `resultats_1761945012.json` — **no_trailing_newline** — Fin de fichier sans newline
+- `resultats_1761945129.json` — **no_trailing_newline** — Fin de fichier sans newline

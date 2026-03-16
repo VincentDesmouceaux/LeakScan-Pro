@@ -1,0 +1,43 @@
+{
+  "input": {
+    "name": "Valérie Ladelnet",
+    "aliases": [
+      "Valerie Ladelnet",
+      "Valérie Desmouceaux Ladelnet",
+      "Valerie Desmouceaux Ladelnet",
+      "Valerie Desmouceuax Ladelnet"
+    ],
+    "emails": [
+      "valerie.ladelnet@yahoo.fr"
+    ],
+    "phone_raw": "0607196702",
+    "phone_e164": "+33607196702",
+    "generated_queries_count": 57,
+    "strict": true,
+    "min_score": 4,
+    "max_hits": 200,
+    "match_url": true
+  },
+  "breaches": {
+    "by_phone": {
+      "ok": false,
+      "reason": "HTTP 401: { \"statusCode\": 401, \"message\": \"Access denied due to improperly formed hibp-api-key.\" }",
+      "breaches": []
+    },
+    "by_email": {
+      "valerie.ladelnet@yahoo.fr": {
+        "ok": false,
+        "reason": "HTTP 401: Your request to the API couldn't be authorised. Check you have the right value in the \"hibp-api-key\" header, refer to the documentation for more: https://haveibeenpwned.com/API/v3#Authorisation",
+        "breaches": []
+      }
+    }
+  },
+  "index_results": [],
+  "dehashed": {
+    "ok": false,
+    "reason": "HTTP 404: {\"message\": \"Need Help? Visit https://app.dehashed.com/documentation/api\"}",
+    "total": 0,
+    "entries": []
+  },
+  "timestamp": 1760137487
+}

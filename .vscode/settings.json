@@ -1,0 +1,11 @@
+{
+    "chatgpt.openOnStartup": true,
+    "python.defaultInterpreterPath": "${workspaceFolder}/.venv/bin/python",
+    "python.analysis.diagnosticMode": "workspace",
+    "python.analysis.exclude": ["**/.venv/**"],
+    "python.analysis.stubPath": "${workspaceFolder}/typings",
+    "python.terminal.activateEnvironment": true,
+    "files.exclude": {
+        "**/.venv": false
+    }
+}
