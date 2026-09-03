@@ -1,0 +1,9 @@
+
+# Private / generated data
+.env
+leakscan/.env
+*.env
+leak_scan_results_*.json
+leak_scan_results_*.csv
+debug_run_*.json
+debug_run_*.csv
