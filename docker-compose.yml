@@ -3,40 +3,84 @@ services:
     build:
       context: .
       dockerfile: Dockerfile
+
     image: leakscan-api:latest
     container_name: leakscan-api
-    # Use image default CMD (starts embedded Tor + API)
+
+    # Use image default CMD:
+    # embedded Tor + FastAPI/Uvicorn
     ports:
       - "${HOST_PORT:-6500}:${PORT:-6500}"
+
     environment:
+      # -----------------------------------------------------------
+      # API
+      # -----------------------------------------------------------
       - PORT=${PORT:-6500}
       - LEAKSCAN_DEBUG=1
-      - LEAKSCAN_INDEXERS=${LEAKSCAN_INDEXERS:-ahmia,metager,onionsearchengine,onionland,searxng}
+      - API_TOKEN=${API_TOKEN:-}
+
+      # -----------------------------------------------------------
+      # INDEXERS
+      # -----------------------------------------------------------
+      # These names must match _init_indexers() in leak_scan_pro.py
+      - LEAKSCAN_INDEXERS=ahmia,onionsearchengine,onionland,mojeek
+      - LEAKSCAN_ENABLE_ONION_INDEXERS=true
+
+      # Optional DuckDuckGo HTML indexer
+      - LEAKSCAN_ENABLE_DDG=${LEAKSCAN_ENABLE_DDG:-false}
+
+      # Optional self-hosted / external SearXNG
       - SEARX_URL=${SEARX_URL:-}
-      # Enable Onion resolver (embedded Tor)
+
+      # -----------------------------------------------------------
+      # TOR / ONION
+      # -----------------------------------------------------------
       - ENABLE_ONION_RESOLVER=1
       - TOR_SOCKS_HOST=127.0.0.1
       - TOR_SOCKS_PORT=9050
+
       - ONION_RESOLVE_TIMEOUT=25
       - ONION_RESOLVE_MAX=10
       - ONION_RESOLVE_SLEEP=1.0
-      # Optional reliability/capacity boosters
+
+      # -----------------------------------------------------------
+      # SCANNER
+      # -----------------------------------------------------------
+      - LEAKSCAN_TIMEOUT=${LEAKSCAN_TIMEOUT:-35}
+      - LEAKSCAN_SLEEP=${LEAKSCAN_SLEEP:-1.2}
+      - LEAKSCAN_MAX_QUERIES=${LEAKSCAN_MAX_QUERIES:-80}
+      - LEAKSCAN_MAX_COMBOS=${LEAKSCAN_MAX_COMBOS:-18}
+      - LEAKSCAN_INDEXER_FAIL_DISABLE=${LEAKSCAN_INDEXER_FAIL_DISABLE:-3}
+
+      # Do not inherit host proxy configuration by default
+      - LEAKSCAN_TRUST_ENV=${LEAKSCAN_TRUST_ENV:-0}
+
+      # Optional custom user-agent
+      - LEAKSCAN_UA=${LEAKSCAN_UA:-}
+
+      # -----------------------------------------------------------
+      # OPTIONAL SEARCH / OSINT PROVIDERS
+      # -----------------------------------------------------------
       - GOOGLE_API_KEY=${GOOGLE_API_KEY:-}
       - GOOGLE_CSE_ID=${GOOGLE_CSE_ID:-}
       - BING_API_KEY=${BING_API_KEY:-}
-      - SEARX_URL=${SEARX_URL:-}
-      - LEAKSCAN_UA=${LEAKSCAN_UA:-}
-      - LEAKSCAN_SLEEP=1.2
-      # Email/breach lookups
+
+      # -----------------------------------------------------------
+      # OPTIONAL EMAIL / BREACH PROVIDERS
+      # -----------------------------------------------------------
       - IPQS_API_KEY=${IPQS_API_KEY:-}
       - EMAILREP_TOKEN=${EMAILREP_TOKEN:-}
       - LEAKCHECK_API_KEY=${LEAKCHECK_API_KEY:-}
+
       - RAPIDAPI_KEY=${RAPIDAPI_KEY:-}
       - BREACHDIRECTORY_HOST=${BREACHDIRECTORY_HOST:-breachdirectory.p.rapidapi.com}
+
       - LEAKLOOKUP_API_KEY=${LEAKLOOKUP_API_KEY:-}
-      - API_TOKEN=${API_TOKEN:-}
+
       - HIBP_API_KEY=${HIBP_API_KEY:-}
+
       - DEHASHED_EMAIL=${DEHASHED_EMAIL:-}
       - DEHASHED_API_KEY=${DEHASHED_API_KEY:-}
+
     restart: unless-stopped
-    # No external tor service needed

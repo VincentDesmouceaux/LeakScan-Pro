@@ -31,8 +31,10 @@ app.mount("/static", StaticFiles(directory=str(STATIC_DIR)), name="static")
 
 LAST_RESULTS: Dict[str, Any] = {}
 
-
 def check_token(authorization: Optional[str] = Header(None)):
+    if not API_TOKEN:
+        return
+
     if os.getenv("ALLOW_UI_WITHOUT_TOKEN") == "true":
         return
 
@@ -41,6 +43,7 @@ def check_token(authorization: Optional[str] = Header(None)):
 
     if authorization.split(" ", 1)[1].strip() != API_TOKEN:
         raise HTTPException(status_code=403)
+   
 
 
 class ScanRequest(BaseModel):
